@@ -7,10 +7,10 @@ import java.util.Locale
  * Доступные пресеты длительности таймера блокировки.
  */
 enum class DurationPreset(val durationSeconds: Long) {
-    /** Быстрый тестовый режим — 10 секунд */
-    TEN_SECONDS(10L),
+    /** Рабочий режим — 10 минут (600 секунд) */
+    TEN_MINUTES(600L),
 
-    /** Рабочий режим лекции — 5 минут (300 секунд) */
+    /** Дополнительный пресет — 5 минут (300 секунд) */
     FIVE_MINUTES(300L)
 }
 
@@ -48,7 +48,7 @@ data class LectureUiState(
     /** Текущая фаза жизненного цикла режима лекции */
     val phase: LecturePhase = LecturePhase.IDLE,
     /** Выбранная длительность таймера */
-    val durationPreset: DurationPreset = DurationPreset.TEN_SECONDS,
+    val durationPreset: DurationPreset = DurationPreset.TEN_MINUTES,
     /** Введённое пользователем ключевое слово для поиска лекции */
     val keyword: String = "",
     /** Пакет целевого приложения (по умолчанию com.google.android.youtube) */

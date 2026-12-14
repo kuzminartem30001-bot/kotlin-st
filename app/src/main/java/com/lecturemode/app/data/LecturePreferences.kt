@@ -17,13 +17,13 @@ class LecturePreferences(context: Context) {
     )
 
     /**
-     * Выбранный пресет таймера: «10 сек (Тест)» или «5 минут».
+     * Выбранный пресет таймера: по умолчанию 10 минут.
      */
     var durationPreset: DurationPreset
         get() {
-            val savedName = prefs.getString(KEY_DURATION_PRESET, DurationPreset.TEN_SECONDS.name)
+            val savedName = prefs.getString(KEY_DURATION_PRESET, DurationPreset.TEN_MINUTES.name)
             return DurationPreset.entries.firstOrNull { it.name == savedName }
-                ?: DurationPreset.TEN_SECONDS
+                ?: DurationPreset.TEN_MINUTES
         }
         set(value) {
             prefs.edit().putString(KEY_DURATION_PRESET, value.name).apply()

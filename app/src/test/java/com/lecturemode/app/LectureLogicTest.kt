@@ -14,10 +14,10 @@ import org.junit.Test
 class LectureLogicTest {
 
     @Test
-    fun formatCountdown_formatsZeroTenAndFiveMinutesCorrectly() {
+    fun formatCountdown_formatsZeroFiveAndTenMinutesCorrectly() {
         assertEquals("00:00", LectureRules.formatCountdown(0L))
         assertEquals("00:00", LectureRules.formatCountdown(-5L))
-        assertEquals("00:10", LectureRules.formatCountdown(DurationPreset.TEN_SECONDS.durationSeconds))
+        assertEquals("10:00", LectureRules.formatCountdown(DurationPreset.TEN_MINUTES.durationSeconds))
         assertEquals("05:00", LectureRules.formatCountdown(DurationPreset.FIVE_MINUTES.durationSeconds))
         assertEquals("01:05", LectureRules.formatCountdown(65L))
     }

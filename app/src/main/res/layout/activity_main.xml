@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    Минималистичный главный экран MainActivity (XML View + Material Design 3).
+    Минималистичный главный экран MainActivity (XML View + ViewBinding + Material Design 3).
     Содержит только одну акцентную кнопку «Начать проверку».
 -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
